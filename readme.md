@@ -28,7 +28,7 @@ I build end-to-end web applications with a focus on clarity — thoughtful inter
 
 ### Technologies
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,nestjs,tailwind,mongodb,postgresql,git,linux" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,nestjs,tailwind,mongodb,postgresql,figma,git,linux" />
 
 </div>
 
